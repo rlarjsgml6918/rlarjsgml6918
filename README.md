@@ -30,8 +30,12 @@
 
 ## Contact
 
-- GitHub: [@rlarjsgml6918](https://github.com/rlarjsgml6918)
-- Instagram: [@kk_nniii](https://www.instagram.com/kk_nniii/)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-rlarjsgml6918-1e1b4b?style=for-the-badge&logo=github&logoColor=a78bfa)](https://github.com/rlarjsgml6918)
+[![Instagram](https://img.shields.io/badge/Instagram-kk__nniii-1e1b4b?style=for-the-badge&logo=instagram&logoColor=a78bfa)](https://www.instagram.com/kk_nniii/)
+
+</div>
 
 <div align="center">
 
