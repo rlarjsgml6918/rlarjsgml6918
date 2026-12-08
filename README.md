@@ -2,9 +2,11 @@
 
 <img src="assets/gamer-cat.jpg" width="260" alt="헤드셋을 끼고 마우스를 잡은 고양이" />
 
-# 궐니 입니다
+# 궐니
 
 ### Backend Developer
+
+`#고양이수집가` `#고양이최고` `#고양이가세계를지배한다` `#고양이는사랑입니다` `#집사아니고시종`
 
 ![Python](https://img.shields.io/badge/Python-1e1b4b?style=for-the-badge&logo=python&logoColor=a78bfa)
 ![Java](https://img.shields.io/badge/Java-1e1b4b?style=for-the-badge&logo=openjdk&logoColor=a78bfa)
