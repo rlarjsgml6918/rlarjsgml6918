@@ -7,6 +7,7 @@
 ### Backend Developer
 
 `#고양이수집가` `#고양이최고` `#고양이가세계를지배한다`
+
 ![Python](https://img.shields.io/badge/Python-1e1b4b?style=for-the-badge&logo=python&logoColor=a78bfa)
 ![Java](https://img.shields.io/badge/Java-1e1b4b?style=for-the-badge&logo=openjdk&logoColor=a78bfa)
 ![Git](https://img.shields.io/badge/Git-1e1b4b?style=for-the-badge&logo=git&logoColor=a78bfa)
