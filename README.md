@@ -32,6 +32,14 @@ QUEST   :  대 AI 시대에서 컴퓨터공학과에서 살아남기
 
 </div>
 
+## Snake
+
+<div align="center">
+
+<img src="assets/snake.svg" alt="잔디를 먹는 보라색 뱀" />
+
+</div>
+
 ## Contact
 
 <div align="center">
